@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medet Mekanik | Bursa Tesisat, Tamirat ve Tadilat Hizmetleri</title>
+    
+    <!-- SEO Meta Etiketleri -->
+    <meta name="description" content="Medet Mekanik Bursa geneli 7/24 tesisat, cihazla kırmadan su kaçağı tespiti, banyo ve mutfak tadilatı, seramik fayans işlerinde profesyonel çözümler sunar.">
+    <meta name="keywords" content="bursa tesisat, su kaçağı tespiti bursa, banyo tadilatı bursa, medet mekanik, sıhhi tesisat tamiri bursa">
+    
+    <!-- Tailwind CSS (Görsel Tasarım İçin) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome (Modern Simgeler İçin) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: Poppins (Okunabilirliği Yüksek Modern Yazı Tipi) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            900: '#0c2340', // Logodaki koyu lacivert tonu
+                            800: '#142f54',
+                            700: '#1c3c66',
+                        },
+                        brandOrange: {
+                            DEFAULT: '#f27a1a', // Logodaki turuncu tonu
+                            hover: '#d9640d'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* İnce detaylar ve yumuşak geçişler */
+        .gallery-item {
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased pb-16 lg:pb-0">
+
+    <!-- Üst Bar / Acil Durum İletişim -->
+    <div class="bg-navy-900 text-white text-xs sm:text-sm py-2 px-4 border-b border-navy-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <span><i class="fa-solid fa-map-pin text-brandOrange"></i> Bursa Geneli Hizmet</span>
+                <span class="hidden md:inline">|</span>
+                <span><i class="fa-solid fa-shield-halved text-brandOrange"></i> Güvenilir • Hızlı • Kaliteli</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:05442960049" class="hover:text-brandOrange transition"><i class="fa-solid fa-phone"></i> 0544 296 00 49</a>
+                <a href="https://wa.me/905442960049" target="_blank" class="hover:text-green-400 transition"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigasyon / Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo Alanı -->
+            <a href="#anasayfa" class="flex items-center gap-2">
+                <img src="logo.png" alt="Medet Mekanik Logo" class="h-14 w-auto object-contain" onerror="this.style.display='none'; document.getElementById('text-logo').style.display='flex';">
+                <div id="text-logo" class="hidden flex-col">
+                    <span class="text-xl font-extrabold text-navy-900 tracking-wider">MEDET</span>
+                    <span class="text-xs font-bold text-brandOrange tracking-widest uppercase -mt-1">MEKANİK</span>
+                </div>
+            </a>
+
+            <!-- Masaüstü Menü -->
+            <nav class="hidden lg:flex items-center gap-8 font-medium text-navy-900">
+                <a href="#anasayfa" class="hover:text-brandOrange transition">Anasayfa</a>
+                <a href="#hizmetler" class="hover:text-brandOrange transition">Hizmetler</a>
+                <a href="#galeri" class="hover:text-brandOrange transition">Galeri</a>
+                <a href="#bolgeler" class="hover:text-brandOrange transition">Hizmet Bölgeleri</a>
+                <a href="#hakkimizda" class="hover:text-brandOrange transition">Hakkımızda</a>
+                <a href="#sss" class="hover:text-brandOrange transition">S.S.S.</a>
+                <a href="#iletisim" class="hover:text-brandOrange transition">İletişim</a>
+            </nav>
+
+            <!-- Masaüstü CTA Buton -->
+            <div class="hidden lg:block">
+                <a href="tel:05442960049" class="bg-navy-900 hover:bg-navy-800 text-white font-semibold py-2 px-5 rounded-lg border-b-2 border-brandOrange transition inline-flex items-center gap-2">
+                    <i class="fa-solid fa-phone-volume"></i> Hemen Ara
+                </a>
+            </div>
+
+            <!-- Mobil Menü Butonu (Hamburger) -->
+            <button id="menu-btn" class="lg:hidden text-navy-900 focus:outline-none p-2" aria-label="Menüyü Aç">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobil Açılır Menü -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 shadow-inner px-4 py-4 space-y-3">
+            <a href="#anasayfa" class="block py-2 text-navy-900 font-medium hover:text-brandOrange border-b border-slate-100">Anasayfa</a>
+            <a href="#hizmetler" class="block py-2 text-navy-900 font-medium hover:text-brandOrange border-b border-slate-100">Hizmetler</a>
+            <a href="#galeri" class="block py-2 text-navy-900 font-medium hover:text-brandOrange border-b border-slate-100">Galeri</a>
+            <a href="#bolgeler" class="block py-2 text-navy-900 font-medium hover:text-brandOrange border-b border-slate-100">Hizmet Bölgeleri</a>
+            <a href="#hakkimizda" class="block py-2 text-navy-900 font-medium hover:text-brandOrange border-b border-slate-100">Hakkımızda</a>
+            <a href="#sss" class="block py-2 text-navy-900 font-medium hover:text-brandOrange border-b border-slate-100">S.S.S.</a>
+            <a href="#iletisim" class="block py-2 text-navy-900 font-medium hover:text-brandOrange border-b border-slate-100">İletişim</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <a href="tel:05442960049" class="bg-navy-900 text-center text-white py-3 rounded-lg font-semibold flex justify-center items-center gap-2"><i class="fa-solid fa-phone"></i> Hemen Ara</a>
+                <a href="https://wa.me/905442960049" target="_blank" class="bg-green-600 text-center text-white py-3 rounded-lg font-semibold flex justify-center items-center gap-2"><i class="fa-brands fa-whatsapp"></i> WhatsApp Destek</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kahraman Alanı (Hero Section) -->
+    <section id="anasayfa" class="relative bg-navy-900 text-white py-20 lg:py-32 overflow-hidden">
+        <!-- Arka Plan Görseli (Tesisat Araç Gereçleri) -->
+        <div class="absolute inset-0 opacity-15 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&q=80&w=1600');"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 flex flex-col lg:flex-row items-center gap-12">
+            <!-- Sol Metin Alanı -->
+            <div class="flex-1 text-center lg:text-left space-y-6">
+                <span class="inline-block bg-brandOrange/20 text-brandOrange font-bold px-4 py-1.5 rounded-full text-sm uppercase tracking-wider border border-brandOrange/30">
+                    Bursa Geneli 7/24 Teknik Hizmet
+                </span>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+                    Bursa'nın Güvenilir <br>
+                    <span class="text-brandOrange">Tesisat ve Tadilat</span> Hizmeti
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg max-w-xl mx-auto lg:mx-0">
+                    Medet Mekanik güvencesiyle; banyo yenilemeden noktasal kaçak tespitine, sıhhi tesisattan anahtar teslim ev tadilatına kadar tüm teknik ihtiyaçlarınızda uzman çözümler sunuyoruz.
+                </p>
+                <!-- CTA Butonları -->
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                    <a href="tel:05442960049" class="w-full sm:w-auto bg-brandOrange hover:bg-brandOrange-hover text-white text-lg font-bold py-4 px-8 rounded-lg shadow-lg shadow-brandOrange/30 hover:shadow-xl transition flex items-center justify-center gap-3">
+                        <i class="fa-solid fa-phone-volume text-xl"></i> Hemen Ara
+                    </a>
+                    <a href="https://wa.me/905442960049" target="_blank" class="w-full sm:w-auto bg-[#25D366] hover:bg-[#20ba56] text-white text-lg font-bold py-4 px-8 rounded-lg shadow-lg shadow-green-600/30 hover:shadow-xl transition flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> WhatsApp Destek
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Sağ Görsel/Kutular -->
+            <div class="flex-1 relative w-full max-w-md lg:max-w-none">
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 p-8 rounded-2xl shadow-2xl relative overflow-hidden">
+                    <div class="absolute -top-10 -right-10 w-32 h-32 bg-brandOrange rounded-full filter blur-3xl opacity-30"></div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fa-solid fa-screwdriver-wrench text-brandOrange"></i> Neden Biz?</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="bg-brandOrange/20 p-2 rounded-lg text-brandOrange mt-1"><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <h4 class="font-semibold text-white">Yenilikçi Cihazlar ile Tespit</h4>
+                                <p class="text-xs text-slate-300">Su kaçaklarını kırmadan termal kameralarla noktasal buluyoruz.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="bg-brandOrange/20 p-2 rounded-lg text-brandOrange mt-1"><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <h4 class="font-semibold text-white">Eksiksiz & Zamanında Teslim</h4>
+                                <p class="text-xs text-slate-300">Tadilat ve yenileme süreçlerini taahhüt ettiğimiz tarihte bitiriyoruz.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="bg-brandOrange/20 p-2 rounded-lg text-brandOrange mt-1"><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <h4 class="font-semibold text-white">7/24 Hızlı Acil Müdahale</h4>
+                                <p class="text-xs text-slate-300">Aniden gelişen tesisat sorunlarında Bursa genelinde yanınızdayız.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hizmetler Bölümü -->
+    <section id="hizmetler" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brandOrange font-bold tracking-wider uppercase">Çözümlerimiz</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-2">Neler Yapıyoruz?</h2>
+                <div class="h-1 w-20 bg-brandOrange mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-600 mt-4">Ev ve iş yerlerinizin tüm mekanik tesisat ve dekorasyon süreçlerini profesyonel olarak koordine ediyoruz.</p>
+            </div>
+
+            <!-- Hizmet Kartları Grid Yapısı -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 1. Su Tesisatı -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between border-t-4 border-navy-900">
+                    <div>
+                        <div class="text-4xl text-brandOrange mb-4"><i class="fa-solid fa-faucet-drip"></i></div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-2">Su Tesisatı</h3>
+                        <p class="text-slate-600 text-sm">Sıcak, soğuk su boru hatlarının sıfırdan çekilmesi, tesisat yenileme ve tıkanıklık açma hizmetleri.</p>
+                    </div>
+                    <a href="#iletisim" class="mt-6 text-brandOrange font-semibold text-sm hover:underline inline-flex items-center gap-1">Detaylı Bilgi <i class="fa-solid fa-chevron-right text-xs"></i></a>
+                </div>
+
+                <!-- 2. Kaçak Tespiti -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between border-t-4 border-brandOrange">
+                    <div>
+                        <div class="text-4xl text-brandOrange mb-4"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-2">Kaçak Tespiti</h3>
+                        <p class="text-slate-600 text-sm">Evinizi kırmadan, modern akustik dinleme cihazları ve termal kameralar ile noktasal su sızıntısı bulma.</p>
+                    </div>
+                    <a href="#iletisim" class="mt-6 text-brandOrange font-semibold text-sm hover:underline inline-flex items-center gap-1">Detaylı Bilgi <i class="fa-solid fa-chevron-right text-xs"></i></a>
+                </div>
+
+                <!-- 3. Banyo Tadilatı -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between border-t-4 border-navy-900">
+                    <div>
+                        <div class="text-4xl text-brandOrange mb-4"><i class="fa-solid fa-bath"></i></div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-2">Banyo Tadilatı</h3>
+                        <p class="text-slate-600 text-sm">Duşakabin montajı, vitrifiye yenileme, lavabo-musluk değişimi ve modern banyo tasarımları.</p>
+                    </div>
+                    <a href="#iletisim" class="mt-6 text-brandOrange font-semibold text-sm hover:underline inline-flex items-center gap-1">Detaylı Bilgi <i class="fa-solid fa-chevron-right text-xs"></i></a>
+                </div>
+
+                <!-- 4. Mutfak Yenileme -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between border-t-4 border-brandOrange">
+                    <div>
+                        <div class="text-4xl text-brandOrange mb-4"><i class="fa-solid fa-kitchen-set"></i></div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-2">Mutfak Yenileme</h3>
+                        <p class="text-slate-600 text-sm">Mutfak dolabı, tezgah uygulamaları, evye, batarya değişimi and tüm mutfak sıhhi tesisat işlemleri.</p>
+                    </div>
+                    <a href="#iletisim" class="mt-6 text-brandOrange font-semibold text-sm hover:underline inline-flex items-center gap-1">Detaylı Bilgi <i class="fa-solid fa-chevron-right text-xs"></i></a>
+                </div>
+
+                <!-- 5. Seramik ve Fayans -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between border-t-4 border-navy-900">
+                    <div>
+                        <div class="text-4xl text-brandOrange mb-4"><i class="fa-solid fa-border-all"></i></div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-2">Seramik ve Fayans</h3>
+                        <p class="text-slate-600 text-sm">Uzman ustalarımız tarafından sıfır hata ve estetik görünüm sunan fayans-seramik işçiliği.</p>
+                    </div>
+                    <a href="#iletisim" class="mt-6 text-brandOrange font-semibold text-sm hover:underline inline-flex items-center gap-1">Detaylı Bilgi <i class="fa-solid fa-chevron-right text-xs"></i></a>
+                </div>
+
+                <!-- 6. Boya ve Alçı -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between border-t-4 border-brandOrange">
+                    <div>
+                        <div class="text-4xl text-brandOrange mb-4"><i class="fa-solid fa-paint-roller"></i></div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-2">Boya ve Alçı</h3>
+                        <p class="text-slate-600 text-sm">Alçı sıva arızalarının giderilmesi, zımpara, astar ve birinci sınıf kalitede boya uygulamaları.</p>
+                    </div>
+                    <a href="#iletisim" class="mt-6 text-brandOrange font-semibold text-sm hover:underline inline-flex items-center gap-1">Detaylı Bilgi <i class="fa-solid fa-chevron-right text-xs"></i></a>
+                </div>
+
+                <!-- 7. Elektrik İşleri -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between border-t-4 border-navy-900">
+                    <div>
+                        <div class="text-4xl text-brandOrange mb-4"><i class="fa-solid fa-bolt"></i></div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-2">Elektrik İşleri</h3>
+                        <p class="text-slate-600 text-sm">Priz, anahtar, armatür montajı, kablo yenileme ve tadilat esnasındaki tüm elektrik tesisatı düzenlemeleri.</p>
+                    </div>
+                    <a href="#iletisim" class="mt-6 text-brandOrange font-semibold text-sm hover:underline inline-flex items-center gap-1">Detaylı Bilgi <i class="fa-solid fa-chevron-right text-xs"></i></a>
+                </div>
+
+                <!-- 8. Anahtar Teslim Tadilat -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between border-t-4 border-brandOrange">
+                    <div>
+                        <div class="text-4xl text-brandOrange mb-4"><i class="fa-solid fa-hammer"></i></div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-2">Anahtar Teslim Tadilat</h3>
+                        <p class="text-slate-600 text-sm">Kırım dökümden itibaren tüm aşamaları planlıyor, hayalinizdeki evi eksiksiz teslim ediyoruz.</p>
+                    </div>
+                    <a href="#iletisim" class="mt-6 text-brandOrange font-semibold text-sm hover:underline inline-flex items-center gap-1">Detaylı Bilgi <i class="fa-solid fa-chevron-right text-xs"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İstatistik Bölümü -->
+    <section id="istatistikler" class="bg-navy-900 text-white py-16 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1585144860106-99800af68a37?auto=format&fit=crop&q=80&w=1200');"></div>
+        <div class="relative max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <span class="block text-4xl sm:text-5xl font-extrabold text-brandOrange counter-num animate-pulse" data-target="500" data-suffix="+">0</span>
+                    <span class="text-xs sm:text-sm text-slate-300 font-semibold uppercase tracking-wider mt-2 block">Tamamlanan İş</span>
+                </div>
+                <div>
+                    <span class="block text-4xl sm:text-5xl font-extrabold text-brandOrange counter-num animate-pulse" data-target="100" data-suffix="%">0</span>
+                    <span class="text-xs sm:text-sm text-slate-300 font-semibold uppercase tracking-wider mt-2 block">Memnuniyet</span>
+                </div>
+                <div>
+                    <span class="block text-4xl sm:text-5xl font-extrabold text-brandOrange">7/24</span>
+                    <span class="text-xs sm:text-sm text-slate-300 font-semibold uppercase tracking-wider mt-2 block">Acil Destek</span>
+                </div>
+                <div>
+                    <span class="block text-4xl sm:text-5xl font-extrabold text-brandOrange counter-num animate-pulse" data-target="15" data-suffix="+">0</span>
+                    <span class="text-xs sm:text-sm text-slate-300 font-semibold uppercase tracking-wider mt-2 block">Hizmet Bölgesi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Bölümü -->
+    <section id="galeri" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brandOrange font-bold tracking-wider uppercase">Uygulamalarımız</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-2">Çalışma Galerimiz</h2>
+                <div class="h-1 w-20 bg-brandOrange mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-600 mt-4">Ev içi sıhhi tesisat ve lüks banyo yenileme projelerimizden gerçek kesitler.</p>
+            </div>
+
+            <!-- Galeri Filtre Butonları -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button onclick="filterGallery('all')" class="gallery-filter-btn px-5 py-2 rounded-full font-medium border border-navy-900 bg-navy-900 text-white transition">Tümü</button>
+                <button onclick="filterGallery('banyo')" class="gallery-filter-btn px-5 py-2 rounded-full font-medium border border-slate-200 text-navy-900 hover:border-brandOrange hover:text-brandOrange transition">Banyo Yenileme</button>
+                <button onclick="filterGallery('tesisat')" class="gallery-filter-btn px-5 py-2 rounded-full font-medium border border-slate-200 text-navy-900 hover:border-brandOrange hover:text-brandOrange transition">Tesisat Montajı</button>
+                <button onclick="filterGallery('ozel')" class="gallery-filter-btn px-5 py-2 rounded-full font-medium border border-slate-200 text-navy-900 hover:border-brandOrange hover:text-brandOrange transition">Özel Tasarım</button>
+            </div>
+
+            <!-- Galeri Görselleri (Sizin Gerçek Çalışmalarınız) -->
+            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 1. Görsel (Klozet ve Banyo) -->
+                <div class="gallery-item group relative cursor-pointer overflow-hidden rounded-xl shadow-lg" data-category="banyo" onclick="openLightbox(this)">
+                    <img src="galeri-1.jpg" alt="Modern Banyo ve Klozet Montajı" class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brandOrange text-xs font-bold uppercase tracking-wider">Banyo Yenileme</span>
+                        <h4 class="text-white font-bold text-lg">Asma Klozet ve Gömme Rezervuar Kurulumu</h4>
+                    </div>
+                </div>
+
+                <!-- 2. Görsel (Kurna ve Altın Çeşmeler) -->
+                <div class="gallery-item group relative cursor-pointer overflow-hidden rounded-xl shadow-lg" data-category="tesisat" onclick="openLightbox(this)">
+                    <img src="galeri-2.jpg" alt="Mermer Kurna ve Çift Altın Musluk" class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brandOrange text-xs font-bold uppercase tracking-wider">Tesisat Montajı</span>
+                        <h4 class="text-white font-bold text-lg">Hamam Konsept Mermer Kurna Altyapısı</h4>
+                    </div>
+                </div>
+
+                <!-- 3. Görsel (Siyah Musluk Lavabo Yakın Çekim) -->
+                <div class="gallery-item group relative cursor-pointer overflow-hidden rounded-xl shadow-lg" data-category="tesisat" onclick="openLightbox(this)">
+                    <img src="galeri-3.jpg" alt="Siyah Bataryalı Modern Lavabo" class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brandOrange text-xs font-bold uppercase tracking-wider">Tesisat Montajı</span>
+                        <h4 class="text-white font-bold text-lg">Mat Siyah Eviye Batarya Bağlantısı</h4>
+                    </div>
+                </div>
+
+                <!-- 4. Görsel (Banyo Dolabı ve Lavabo) -->
+                <div class="gallery-item group relative cursor-pointer overflow-hidden rounded-xl shadow-lg" data-category="banyo" onclick="openLightbox(this)">
+                    <img src="galeri-4.jpg" alt="Banyo Dolabı Kurulumu" class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brandOrange text-xs font-bold uppercase tracking-wider">Banyo Yenileme</span>
+                        <h4 class="text-white font-bold text-lg">Aynalı Üst Modül ve Banyo Dolabı</h4>
+                    </div>
+                </div>
+
+                <!-- 5. Görsel (LED Aydınlatmalı Banyo) -->
+                <div class="gallery-item group relative cursor-pointer overflow-hidden rounded-xl shadow-lg" data-category="ozel" onclick="openLightbox(this)">
+                    <img src="galeri-5.jpg" alt="LED Aydınlatmalı Banyo Tasarımı" class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brandOrange text-xs font-bold uppercase tracking-wider">Özel Tasarım</span>
+                        <h4 class="text-white font-bold text-lg">Şerit LED Destekli Akıllı Banyo</h4>
+                    </div>
+                </div>
+
+                <!-- 6. Görsel (Duş Alanı ve Kurna) -->
+                <div class="gallery-item group relative cursor-pointer overflow-hidden rounded-xl shadow-lg" data-category="ozel" onclick="openLightbox(this)">
+                    <img src="galeri-6.jpg" alt="Modern Duş ve Kurna Alanı" class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brandOrange text-xs font-bold uppercase tracking-wider">Özel Tasarım</span>
+                        <h4 class="text-white font-bold text-lg">Banyo Niş Aydınlatması ve Duş Seti</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hizmet Bölgeleri Bölümü -->
+    <section id="bolgeler" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brandOrange font-bold tracking-wider uppercase">Hizmet Alanımız</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-2">Bursa Hizmet Bölgelerimiz</h2>
+                <div class="h-1 w-20 bg-brandOrange mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-600 mt-4">Merkezimiz başta olmak üzere Bursa'nın dört bir yanına acil mobil ekibimiz mevcuttur.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 text-center">
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Osmangazi</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Nilüfer</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Yıldırım</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Mudanya</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Gemlik</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">İnegöl</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Kestel</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Gürsu</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Orhangazi</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">İznik</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Karacabey</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Mustafakemalpaşa</span>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-center gap-3 hover:border-brandOrange transition">
+                    <i class="fa-solid fa-map-pin text-brandOrange text-lg"></i>
+                    <span class="font-bold text-navy-900">Yenişehir</span>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <p class="text-navy-900 font-semibold text-lg flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-circle-info text-brandOrange"></i> Bursa geneli tüm mahalle ve çevre bölgeler için servisimiz mevcuttur.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hakkımızda Bölümü -->
+    <section id="hakkimizda" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row items-center gap-12">
+            <!-- Sol Görsel (Profesyonel Tesisatçı İş Başında) -->
+            <div class="flex-1 relative">
+                <div class="border-4 border-brandOrange rounded-2xl p-3 bg-white shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=800" alt="Medet Mekanik Profesyonel Tesisat Kurulumu" class="rounded-lg w-full h-[400px] object-cover">
+                </div>
+            </div>
+            
+            <!-- Sağ İçerik -->
+            <div class="flex-1 space-y-6">
+                <span class="text-brandOrange font-bold tracking-wider uppercase">Biz Kimiz?</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900">Yılların Tecrübesiyle Kalıcı Çözümler</h2>
+                <div class="h-1 w-20 bg-brandOrange rounded-full"></div>
+                
+                <p class="text-slate-600 leading-relaxed">
+                    Medet Mekanik olarak, Bursa genelinde mekanik tesisat, su kaçağı bulma, sıhhi tesisat tamiratları ve komple banyo, mutfak yenileme (anahtar teslim tadilat) süreçlerinde uzman kadromuzla hizmet vermekteyiz.
+                </p>
+                <p class="text-slate-600 leading-relaxed">
+                    Uygulamalarımızda doğru malzeme, titiz işçilik ve taahhüt edilen teslimat sürelerine maksimum özen göstermeyi ilke edindik. Kalıcı ve profesyonel teknik standartları evlerinize ve iş yerlerinize getiriyoruz.
+                </p>
+
+                <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-100">
+                    <div>
+                        <span class="block text-3xl font-extrabold text-navy-900">10+</span>
+                        <span class="text-xs text-slate-500 uppercase tracking-widest font-semibold">Yıllık Tecrübe</span>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-extrabold text-navy-900">1000+</span>
+                        <span class="text-xs text-slate-500 uppercase tracking-widest font-semibold">Mutlu Müşteri</span>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-extrabold text-navy-900">7/24</span>
+                        <span class="text-xs text-slate-500 uppercase tracking-widest font-semibold">Aktif Destek</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Müşteri Değerlendirmeleri (Slider Yapısı) -->
+    <section class="py-20 bg-slate-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brandOrange font-bold tracking-wider uppercase">Müşteri Yorumları</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-2">Sizden Gelenler</h2>
+                <div class="h-1 w-20 bg-brandOrange mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-600 mt-4">Hizmet verdiğimiz müşterilerimizin deneyim ve değerlendirmeleri.</p>
+            </div>
+
+            <!-- Slider Konteyneri -->
+            <div class="relative max-w-3xl mx-auto">
+                <div class="overflow-hidden relative min-h-[220px] sm:min-h-[180px]">
+                    <!-- Yorum 1 -->
+                    <div class="testimonial-slide absolute inset-x-0 top-0 transition-all duration-500 ease-in-out opacity-100 scale-100 block">
+                        <div class="bg-white p-8 rounded-xl shadow-md border border-slate-200/50 relative text-center">
+                            <span class="absolute top-6 right-6 text-slate-100 text-6xl"><i class="fa-solid fa-quote-right"></i></span>
+                            <div class="text-brandOrange mb-4 flex justify-center gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-600 mb-6 italic text-sm sm:text-base">
+                                "Evimizin komple banyo tadilatını ve tesisatını yaptırdık. Zamanında teslim ettiler, işçilik gerçekten çok temiz ve profesyoneldi."
+                            </p>
+                            <h4 class="font-bold text-navy-900">Ahmet Y.</h4>
+                            <span class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Nilüfer / Bursa</span>
+                        </div>
+                    </div>
+
+                    <!-- Yorum 2 -->
+                    <div class="testimonial-slide absolute inset-x-0 top-0 transition-all duration-500 ease-in-out opacity-0 scale-95 hidden">
+                        <div class="bg-white p-8 rounded-xl shadow-md border border-slate-200/50 relative text-center">
+                            <span class="absolute top-6 right-6 text-slate-100 text-6xl"><i class="fa-solid fa-quote-right"></i></span>
+                            <div class="text-brandOrange mb-4 flex justify-center gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-600 mb-6 italic text-sm sm:text-base">
+                                "Mutfaktaki su sızıntısını kırmadan, dökmeden cihazla tespit edip çok kısa sürede onardılar. Güvenilir ve dürüst çalışan bir ekip."
+                            </p>
+                            <h4 class="font-bold text-navy-900">Elif K.</h4>
+                            <span class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Osmangazi / Bursa</span>
+                        </div>
+                    </div>
+
+                    <!-- Yorum 3 -->
+                    <div class="testimonial-slide absolute inset-x-0 top-0 transition-all duration-500 ease-in-out opacity-0 scale-95 hidden">
+                        <div class="bg-white p-8 rounded-xl shadow-md border border-slate-200/50 relative text-center">
+                            <span class="absolute top-6 right-6 text-slate-100 text-6xl"><i class="fa-solid fa-quote-right"></i></span>
+                            <div class="text-brandOrange mb-4 flex justify-center gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-600 mb-6 italic text-sm sm:text-base">
+                                "Boya, alçı ve seramik işlerimizi tam istediğimiz gibi bitirdiler. Ekibin titiz çalışması ve güler yüzlü olması bizi çok memnun etti."
+                            </p>
+                            <h4 class="font-bold text-navy-900">Mustafa T.</h4>
+                            <span class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Mudanya / Bursa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Okları -->
+                <button onclick="prevSlide()" class="absolute left-0 lg:-left-12 top-1/2 -translate-y-1/2 bg-white hover:bg-brandOrange hover:text-white text-navy-900 w-10 h-10 rounded-full flex items-center justify-center shadow-md transition z-10" aria-label="Önceki Yorum">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button onclick="nextSlide()" class="absolute right-0 lg:-right-12 top-1/2 -translate-y-1/2 bg-white hover:bg-brandOrange hover:text-white text-navy-900 w-10 h-10 rounded-full flex items-center justify-center shadow-md transition z-10" aria-label="Sonraki Yorum">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sık Sorulan Sorular (Accordion) -->
+    <section id="sss" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-brandOrange font-bold tracking-wider uppercase">Merak Edilenler</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-2">Sık Sorulan Sorular</h2>
+                <div class="h-1 w-20 bg-brandOrange mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Accordion Item 1 -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                    <button class="accordion-btn w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-100 transition focus:outline-none">
+                        <span>Cihazla su kaçağı tespiti kırma dökme yapar mı?</span>
+                        <i class="fa-solid fa-chevron-down text-brandOrange transition-transform duration-300"></i>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-6 pb-5 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-50 pt-4">
+                            Hayır. Hassas akustik dinleme cihazları ve termal görüntüleme kameraları kullanarak sızıntının kaynağını noktasal olarak tespit ediyoruz. Sadece onarım yapılması gereken tek bir fayansı veya küçük bir alanı açarak minimum hasarla işlemi tamamlıyoruz.
+                        </p>
+                    </div>
+                </div>
+                <!-- Accordion Item 2 -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                    <button class="accordion-btn w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-100 transition focus:outline-none">
+                        <span>Bursa genelinde acil servisiniz var mı?</span>
+                        <i class="fa-solid fa-chevron-down text-brandOrange transition-transform duration-300"></i>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-6 pb-5 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-50 pt-4">
+                            Evet. Osmangazi, Nilüfer ve Yıldırım başta olmak üzere Bursa'nın tüm ilçelerine (İnegöl, Mudanya, Gemlik vb.) 7/24 kesintisiz acil mobil tesisat servisimiz mevcuttur.
+                        </p>
+                    </div>
+                </div>
+                <!-- Accordion Item 3 -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                    <button class="accordion-btn w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-100 transition focus:outline-none">
+                        <span>Keşif ve fiyatlandırma süreci nasıl işliyor?</span>
+                        <i class="fa-solid fa-chevron-down text-brandOrange transition-transform duration-300"></i>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-6 pb-5 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-50 pt-4">
+                            Adresinize en yakın mobil ekibimizi yönlendiriyoruz. Yapılacak işin (sıhhi tesisat kurulumu, banyo yenileme veya kaçak onarımı) kapsamını inceledikten sonra malzeme ve işçilik dahil şeffaf fiyat teklifimizi iletiyoruz. Onayınızla çalışmaya başlıyoruz.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Maps Bölümü -->
+    <section id="harita" class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="rounded-2xl overflow-hidden shadow-lg border-4 border-slate-100 h-[400px]">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1d29.0609635!2d40.182531!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14ca3df601f09c73%3A0xc07f6e80b2a8291b!2sBursa!5e0!3m2!1str!2str!4v1680000000000" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section id="iletisim" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brandOrange font-bold tracking-wider uppercase">Bize Ulaşın</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy-900 mt-2">İletişim Bilgilerimiz</h2>
+                <div class="h-1 w-20 bg-brandOrange mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-600 mt-4">Merak ettiğiniz konuları sorabilir, fiyat teklifi alabilir veya acil durumlar için bizi hemen arayabilirsiniz.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- İletişim Kanalları (Sol) -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="bg-navy-900 text-white p-8 rounded-2xl relative overflow-hidden">
+                        <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-brandOrange rounded-full filter blur-3xl opacity-20"></div>
+                        <h3 class="text-2xl font-bold mb-6">Medet Mekanik</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Telefon -->
+                            <div class="flex items-start gap-4">
+                                <span class="bg-brandOrange/20 p-3 rounded-lg text-brandOrange mt-1"><i class="fa-solid fa-phone text-xl"></i></span>
+                                <div>
+                                    <span class="block text-slate-400 text-xs uppercase tracking-wider">Hemen Arayın</span>
+                                    <a href="tel:05442960049" class="text-xl font-bold hover:underline transition">0544 296 00 49</a>
+                                </div>
+                            </div>
+                            
+                            <!-- WhatsApp -->
+                            <div class="flex items-start gap-4">
+                                <span class="bg-[#25D366]/20 p-3 rounded-lg text-[#25D366] mt-1"><i class="fa-brands fa-whatsapp text-2xl"></i></span>
+                                <div>
+                                    <span class="block text-slate-400 text-xs uppercase tracking-wider">WhatsApp Destek Hattı</span>
+                                    <a href="https://wa.me/905442960049" target="_blank" class="text-xl font-bold hover:underline transition">0544 296 00 49</a>
+                                </div>
+                            </div>
+
+                            <!-- Bölge -->
+                            <div class="flex items-start gap-4">
+                                <span class="bg-brandOrange/20 p-3 rounded-lg text-brandOrange mt-1"><i class="fa-solid fa-location-dot text-xl"></i></span>
+                                <div>
+                                    <span class="block text-slate-400 text-xs uppercase tracking-wider">Hizmet Bölgesi</span>
+                                    <span class="font-semibold text-lg">Bursa Geneli (Tüm İlçeler)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- İletişim Formu (Sağ) -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                        <h3 class="text-2xl font-bold text-navy-900 mb-6">Bize Mesaj Gönderin</h3>
+                        <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1" for="name">Adınız Soyadınız *</label>
+                                    <input type="text" id="name" required class="w-full bg-slate-50 border border-slate-300 rounded-lg py-3 px-4 focus:outline-none focus:ring-2 focus:ring-brandOrange text-slate-800">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1" for="phone">Telefon Numaranız *</label>
+                                    <input type="tel" id="phone" required class="w-full bg-slate-50 border border-slate-300 rounded-lg py-3 px-4 focus:outline-none focus:ring-2 focus:ring-brandOrange text-slate-800" placeholder="05__ ___ __ __">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1" for="service">İstediğiniz Hizmet</label>
+                                <select id="service" class="w-full bg-slate-50 border border-slate-300 rounded-lg py-3 px-4 focus:outline-none focus:ring-2 focus:ring-brandOrange text-slate-800">
+                                    <option value="Su Tesisatı">Su Tesisatı</option>
+                                    <option value="Kaçak Tespiti">Kaçak Tespiti</option>
+                                    <option value="Banyo Tadilatı">Banyo Tadilatı</option>
+                                    <option value="Mutfak Yenileme">Mutfak Yenileme</option>
+                                    <option value="Seramik ve Fayans">Seramik ve Fayans</option>
+                                    <option value="Boya ve Alçı">Boya ve Alçı</option>
+                                    <option value="Elektrik İşleri">Elektrik İşleri</option>
+                                    <option value="Anahtar Teslim Tadilat">Anahtar Teslim Tadilat</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1" for="message">Mesajınız *</label>
+                                <textarea id="message" rows="4" required class="w-full bg-slate-50 border border-slate-300 rounded-lg py-3 px-4 focus:outline-none focus:ring-2 focus:ring-brandOrange text-slate-800" placeholder="İhtiyacınızı kısaca yazınız..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-4 px-6 rounded-lg transition duration-300">
+                                Mesajı Gönder
+                            </button>
+                        </form>
+                        <!-- Form Başarı Bildirimi (Gizli) -->
+                        <div id="form-success" class="hidden mt-4 bg-green-100 border border-green-300 text-green-800 px-4 py-3 rounded-lg flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-xl"></i>
+                            <span>Mesajınız iletildi! En kısa sürede sizinle iletişime geçeceğiz.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-900 text-white pt-16 pb-8 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+            <!-- Kurumsal Bilgi -->
+            <div class="space-y-4">
+                <span class="text-2xl font-extrabold tracking-wider text-white">MEDET <span class="text-brandOrange">MEKANİK</span></span>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Bursa genelinde güvenilir teknik tesisat çözümleri ve anahtar teslim tadilat hizmetleri sunuyoruz. Deneyimli kadromuzla yanınızdayız.
+                </p>
+            </div>
+            <!-- Hizmetlerimiz -->
+            <div>
+                <h4 class="text-lg font-bold mb-4 border-b border-navy-800 pb-2">Hizmetlerimiz</h4>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li><a href="#hizmetler" class="hover:text-brandOrange transition">Su Tesisatı & Onarım</a></li>
+                    <li><a href="#hizmetler" class="hover:text-brandOrange transition">Termal Cihazla Kaçak Tespiti</a></li>
+                    <li><a href="#hizmetler" class="hover:text-brandOrange transition">Banyo ve Mutfak Dekorasyon</a></li>
+                    <li><a href="#hizmetler" class="hover:text-brandOrange transition">Fayans & Seramik Uygulaması</a></li>
+                </ul>
+            </div>
+            <!-- Hızlı Bağlantılar -->
+            <div>
+                <h4 class="text-lg font-bold mb-4 border-b border-navy-800 pb-2">Hızlı Linkler</h4>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li><a href="#anasayfa" class="hover:text-brandOrange transition">Anasayfa</a></li>
+                    <li><a href="#hakkimizda" class="hover:text-brandOrange transition">Hakkımızda</a></li>
+                    <li><a href="#galeri" class="hover:text-brandOrange transition">Uygulamalarımız</a></li>
+                    <li><a href="#iletisim" class="hover:text-brandOrange transition">İletişim</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Telif ve Alt Kısım -->
+        <div class="max-w-7xl mx-auto px-4 pt-8 border-t border-navy-800 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p class="text-xs text-slate-500 text-center sm:text-left">
+                &copy; 2026 Medet Mekanik. Tüm Hakları Saklıdır.
+            </p>
+            <div class="flex gap-4">
+                <a href="https://wa.me/905442960049" target="_blank" class="w-10 h-10 bg-green-600/20 hover:bg-green-600 text-green-400 hover:text-white rounded-full flex items-center justify-center transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="tel:05442960049" class="w-10 h-10 bg-brandOrange/20 hover:bg-brandOrange text-brandOrange hover:text-white rounded-full flex items-center justify-center transition" aria-label="Telefon"><i class="fa-solid fa-phone"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fotoğraf Büyütme Modalı (Lightbox) -->
+    <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/90 flex justify-center items-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-3xl focus:outline-none animate-bounce" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
+        <img id="lightbox-img" src="" alt="Büyütülmüş Resim" class="max-w-full max-h-[85vh] rounded-lg shadow-2xl object-contain">
+    </div>
+
+    <!-- Sabit Masaüstü WhatsApp Butonu -->
+    <a href="https://wa.me/905442960049" target="_blank" class="fixed bottom-24 sm:bottom-6 right-6 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:bg-[#20ba56] hover:scale-110 transition duration-300 flex items-center justify-center" aria-label="WhatsApp Destek">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Mobil Sabit Alt Arama/WhatsApp Çubuğu (Tek Tık Arama) -->
+    <div class="fixed bottom-0 inset-x-0 z-40 bg-white border-t border-slate-200 grid grid-cols-2 lg:hidden shadow-2xl">
+        <a href="tel:05442960049" class="bg-navy-900 text-white py-4 text-center font-bold flex items-center justify-center gap-2 border-r border-navy-800 hover:bg-navy-800 transition">
+            <i class="fa-solid fa-phone"></i> Hemen Ara
+        </a>
+        <a href="https://wa.me/905442960049" target="_blank" class="bg-[#25D366] text-white py-4 text-center font-bold flex items-center justify-center gap-2 hover:bg-[#20ba56] transition">
+            <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp
+        </a>
+    </div>
+
+    <!-- Sitenin Tüm Etkileşimlerini Yöneten JS Kodları -->
+    <script>
+        // Mobil Menü Açma/Kapama Fonksiyonu
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.replace('fa-xmark', 'fa-bars');
+            } else {
+                icon.classList.replace('fa-bars', 'fa-xmark');
+            }
+        });
+
+        // Menü Bağlantılarına Tıklanınca Mobil Menüyü Kapatma
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuBtn.querySelector('i').classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+
+        // Galeri Filtreleme Fonksiyonu
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.gallery-filter-btn');
+            
+            // Aktif buton rengini değiştirme
+            buttons.forEach(btn => {
+                if(btn.innerText.toLowerCase().includes(category) || (category === 'all' && btn.innerText === 'Tümü')) {
+                    btn.classList.add('bg-navy-900', 'text-white');
+                    btn.classList.remove('border-slate-200', 'text-navy-900');
+                } else {
+                    btn.classList.remove('bg-navy-900', 'text-white');
+                    btn.classList.add('border-slate-200', 'text-navy-900');
+                }
+            });
+
+            // Resimleri filtreleme
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                    setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 10);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.85)';
+                    setTimeout(() => { item.style.display = 'none'; }, 300);
+                }
+            });
+        }
+
+        // Galeri Fotoğraf Büyütme (Lightbox) Açma
+        function openLightbox(element) {
+            const imgSrc = element.querySelector('img').src;
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            
+            lightboxImg.src = imgSrc;
+            lightbox.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Sayfa kaydırmasını engelle
+        }
+
+        // Lightbox Kapatma
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.add('hidden');
+            document.body.style.overflow = 'auto'; // Sayfayı tekrar kaydırılabilir yap
+        }
+
+        // İletişim Form Gönderim Yakalayıcısı
+        function handleFormSubmit(event) {
+            event.preventDefault(); // Sayfanın yenilenmesini engeller.
+            
+            // Bilgileri toplama
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+
+            const form = document.getElementById('contact-form');
+            const successMsg = document.getElementById('form-success');
+
+            successMsg.classList.remove('hidden');
+            form.reset();
+
+            // 5 saniye sonra başarı bildirimini gizleme
+            setTimeout(() => {
+                successMsg.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Sık Sorulan Sorular (Accordion) JS
+        const accButtons = document.querySelectorAll('.accordion-btn');
+        accButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('i');
+                
+                // Diğer açık olan akordeonları kapat
+                accButtons.forEach(otherBtn => {
+                    if (otherBtn !== btn) {
+                        otherBtn.nextElementSibling.style.maxHeight = null;
+                        otherBtn.querySelector('i').classList.remove('rotate-180');
+                    }
+                });
+
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    icon.classList.remove('rotate-180');
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    icon.classList.add('rotate-180');
+                }
+            });
+        });
+
+        // Yorum Sliderı JS
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.testimonial-slide');
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                if (i === index) {
+                    slide.classList.remove('hidden', 'opacity-0', 'scale-95');
+                    slide.classList.add('block', 'opacity-100', 'scale-100');
+                } else {
+                    slide.classList.add('hidden', 'opacity-0', 'scale-95');
+                    slide.classList.remove('block', 'opacity-100', 'scale-100');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        // Her 5 saniyede bir otomatik geçiş
+        setInterval(nextSlide, 5000);
+
+        // Dinamik Sayı Sayma (Counter) Animasyonu
+        const statsSection = document.getElementById('istatistikler');
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    startCounting();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {threshold: 0.3});
+        observer.observe(statsSection);
+
+        function startCounting() {
+            const counters = document.querySelectorAll('.counter-num');
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const suffix = counter.getAttribute('data-suffix') || '';
+                let count = 0;
+                const duration = 2000; // 2 saniye sürecek
+                const stepTime = Math.max(Math.floor(duration / target), 20);
+                const timer = setInterval(() => {
+                    count += Math.ceil(target / 40);
+                    if (count >= target) {
+                        counter.innerText = target + suffix;
+                        clearInterval(timer);
+                    } else {
+                        counter.innerText = count + suffix;
+                    }
+                }, stepTime);
+            });
+        }
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
